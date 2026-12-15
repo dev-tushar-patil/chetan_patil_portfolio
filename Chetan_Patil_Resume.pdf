@@ -1,0 +1,120 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Length 5093 >>
+stream
+BT /F2 22 Tf 0.04 0.06 0.08 rg 54 788.0 Td (Chetan Patil) Tj ET
+BT /F1 12 Tf 0.29 0.33 0.38 rg 54 770.0 Td (Senior Embedded Software Engineer) Tj ET
+BT /F1 9 Tf 0.45 0.48 0.53 rg 54 755.0 Td (Bangalore, India   |   your-email@example.com   |   +91 00000 00000) Tj ET
+BT /F1 9 Tf 0.45 0.48 0.53 rg 54 743.0 Td (https://www.linkedin.com/in/your-profile) Tj ET
+BT /F2 10 Tf 0.17 0.42 0.72 rg 54 725.0 Td (PROFILE) Tj ET
+0.8 0.89 0.99 RG 0.8 w 54 719.0 m 541 719.0 l S
+BT /F1 10 Tf 0.2 0.23 0.27 rg 54 705.0 Td (I am an embedded software engineer with more than 13 years of experience building software that) Tj ET
+BT /F1 10 Tf 0.2 0.23 0.27 rg 54 691.0 Td (runs close to the hardware, from bootloaders and board support packages to production firmware) Tj ET
+BT /F1 10 Tf 0.2 0.23 0.27 rg 54 677.0 Td (and Embedded Linux platforms.) Tj ET
+BT /F1 10 Tf 0.2 0.23 0.27 rg 54 659.0 Td (My work spans the automotive and semiconductor industries, including instrument clusters,) Tj ET
+BT /F1 10 Tf 0.2 0.23 0.27 rg 54 645.0 Td (in-vehicle infotainment and driver-assistance systems. Today I work as a Senior Technical) Tj ET
+BT /F1 10 Tf 0.2 0.23 0.27 rg 54 631.0 Td (Architect at Continental, where I focus on software architecture and system design for automotive) Tj ET
+BT /F1 10 Tf 0.2 0.23 0.27 rg 54 617.0 Td (products.) Tj ET
+BT /F1 10 Tf 0.2 0.23 0.27 rg 54 599.0 Td (I have worked across the full software development lifecycle, from requirements and architecture) Tj ET
+BT /F1 10 Tf 0.2 0.23 0.27 rg 54 585.0 Td (through implementation, integration, validation and release, in both V-Model and Agile teams.) Tj ET
+BT /F2 10 Tf 0.17 0.42 0.72 rg 54 557.0 Td (TECHNICAL SKILLS) Tj ET
+0.8 0.89 0.99 RG 0.8 w 54 551.0 m 541 551.0 l S
+BT /F2 10 Tf 0.2 0.23 0.27 rg 54 537.0 Td (Programming:) Tj ET
+BT /F1 10 Tf 0.2 0.23 0.27 rg 184 537.0 Td (C, C++, Embedded C) Tj ET
+BT /F2 10 Tf 0.2 0.23 0.27 rg 54 523.0 Td (Embedded Systems:) Tj ET
+BT /F1 10 Tf 0.2 0.23 0.27 rg 184 523.0 Td (Embedded Linux, RTOS, BSP, Bootloader) Tj ET
+BT /F2 10 Tf 0.2 0.23 0.27 rg 54 509.0 Td (Operating Systems:) Tj ET
+BT /F1 10 Tf 0.2 0.23 0.27 rg 184 509.0 Td (Linux, Yocto, Zephyr) Tj ET
+BT /F2 10 Tf 0.2 0.23 0.27 rg 54 495.0 Td (Protocols:) Tj ET
+BT /F1 10 Tf 0.2 0.23 0.27 rg 184 495.0 Td (CAN, SPI, I2C, UART) Tj ET
+BT /F2 10 Tf 0.2 0.23 0.27 rg 54 481.0 Td (Automotive:) Tj ET
+BT /F1 10 Tf 0.2 0.23 0.27 rg 184 481.0 Td (ADAS, Adaptive Cruise Control, Automotive Software) Tj ET
+BT /F2 10 Tf 0.2 0.23 0.27 rg 54 467.0 Td (Architecture:) Tj ET
+BT /F1 10 Tf 0.2 0.23 0.27 rg 184 467.0 Td (Software Architecture, SOLID Principles, System Design) Tj ET
+BT /F2 10 Tf 0.17 0.42 0.72 rg 54 443.0 Td (PROFESSIONAL EXPERIENCE) Tj ET
+0.8 0.89 0.99 RG 0.8 w 54 437.0 m 541 437.0 l S
+BT /F2 11 Tf 0.04 0.06 0.08 rg 54 423.0 Td (Continental) Tj ET
+BT /F1 10 Tf 0.2 0.23 0.27 rg 54 408.0 Td (Senior Technical Architect) Tj ET
+BT /F1 9 Tf 0.45 0.48 0.53 rg 460 408.0 Td (Jan 2024 - Present) Tj ET
+BT /F1 10 Tf 0.2 0.23 0.27 rg 54 394.0 Td (Technical Architect) Tj ET
+BT /F1 9 Tf 0.45 0.48 0.53 rg 455.5 394.0 Td (Feb 2021 - Jan 2024) Tj ET
+BT /F1 10 Tf 0.2 0.23 0.27 rg 54 380.0 Td (Technical Specialist) Tj ET
+BT /F1 9 Tf 0.45 0.48 0.53 rg 455.5 380.0 Td (Dec 2019 - Jan 2021) Tj ET
+BT /F1 10 Tf 0.2 0.23 0.27 rg 54 366.0 Td (Software architecture and technical leadership for automotive embedded products.) Tj ET
+BT /F2 11 Tf 0.04 0.06 0.08 rg 54 344.0 Td (BlackPepper Technologies Pvt. Ltd.) Tj ET
+BT /F1 10 Tf 0.2 0.23 0.27 rg 54 329.0 Td (Senior Embedded Software Engineer) Tj ET
+BT /F1 9 Tf 0.45 0.48 0.53 rg 455.5 329.0 Td (Aug 2017 - Nov 2019) Tj ET
+BT /F1 10 Tf 0.2 0.23 0.27 rg 54 315.0 Td (Project: Firmware Development for Digital Instrument Cluster) Tj ET
+BT /F2 11 Tf 0.04 0.06 0.08 rg 54 293.0 Td (Toshiba America Electronic Components, Inc.  \(Assignment during Toshiba tenure\)) Tj ET
+BT /F1 10 Tf 0.2 0.23 0.27 rg 54 278.0 Td (Software Engineer) Tj ET
+BT /F1 9 Tf 0.45 0.48 0.53 rg 455.5 278.0 Td (Apr 2016 - Sep 2016) Tj ET
+BT /F1 10 Tf 0.2 0.23 0.27 rg 54 264.0 Td (Project: Yocto Project and BSP knowledge transfer) Tj ET
+BT /F2 11 Tf 0.04 0.06 0.08 rg 54 242.0 Td (Toshiba) Tj ET
+BT /F1 10 Tf 0.2 0.23 0.27 rg 54 227.0 Td (Software Engineer) Tj ET
+BT /F1 9 Tf 0.45 0.48 0.53 rg 455.5 227.0 Td (Jul 2014 - Jul 2017) Tj ET
+BT /F1 10 Tf 0.2 0.23 0.27 rg 54 213.0 Td (Project: In-Vehicle Infotainment \(IVI\) using Audio-Video Bridging \(AVB\)) Tj ET
+BT /F2 11 Tf 0.04 0.06 0.08 rg 54 191.0 Td (Digisys Labs) Tj ET
+BT /F1 10 Tf 0.2 0.23 0.27 rg 54 176.0 Td (Embedded Software Engineer) Tj ET
+BT /F1 9 Tf 0.45 0.48 0.53 rg 455.5 176.0 Td (Oct 2012 - Jul 2014) Tj ET
+BT /F1 10 Tf 0.2 0.23 0.27 rg 54 162.0 Td (Project: Embedded systems for healthcare and industrial automation) Tj ET
+BT /F2 10 Tf 0.17 0.42 0.72 rg 54 130.0 Td (EDUCATION) Tj ET
+0.8 0.89 0.99 RG 0.8 w 54 124.0 m 541 124.0 l S
+BT /F2 10 Tf 0.2 0.23 0.27 rg 54 110.0 Td (Post Graduation Diploma - Embedded System Design) Tj ET
+BT /F1 9 Tf 0.45 0.48 0.53 rg 523 110.0 Td (2012) Tj ET
+BT /F1 10 Tf 0.2 0.23 0.27 rg 54 96.0 Td (C-DAC, Bangalore) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 875 >>
+stream
+BT /F2 10 Tf 0.2 0.23 0.27 rg 54 788.0 Td (Bachelor of Engineering - Electronics and Communications Engineering) Tj ET
+BT /F1 9 Tf 0.45 0.48 0.53 rg 491.5 788.0 Td (2007 - 2011) Tj ET
+BT /F1 10 Tf 0.2 0.23 0.27 rg 54 774.0 Td (Savitribai Phule Pune University) Tj ET
+BT /F2 10 Tf 0.17 0.42 0.72 rg 54 746.0 Td (CERTIFICATIONS) Tj ET
+0.8 0.89 0.99 RG 0.8 w 54 740.0 m 541 740.0 l S
+BT /F1 10 Tf 0.2 0.23 0.27 rg 54 726.0 Td (SOLID Principles: Introducing Software Architecture & Design - Udemy) Tj ET
+BT /F1 9 Tf 0.45 0.48 0.53 rg 523 726.0 Td (2024) Tj ET
+BT /F1 10 Tf 0.2 0.23 0.27 rg 54 711.0 Td (Introduction to ChatGPT and Generative AI - Udemy) Tj ET
+BT /F1 9 Tf 0.45 0.48 0.53 rg 523 711.0 Td (2024) Tj ET
+BT /F1 10 Tf 0.2 0.23 0.27 rg 54 696.0 Td (Post Graduation Diploma in Embedded System Design - C-DAC) Tj ET
+BT /F1 9 Tf 0.45 0.48 0.53 rg 523 696.0 Td (2012) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Title (Chetan Patil - Resume) /Author (Chetan Patil) >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000320 00000 n 
+0000005465 00000 n 
+0000005601 00000 n 
+0000006527 00000 n 
+0000006663 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R /Info 9 0 R >>
+startxref
+6738
+%%EOF

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dev-tushar-patil.github.io/chetan_patil_portfolio/sitemap.xml
