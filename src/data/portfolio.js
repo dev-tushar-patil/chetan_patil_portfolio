@@ -9,12 +9,34 @@ export const profile = {
   title: 'Senior Embedded Software Engineer',
   focus: ['Embedded Linux', 'Firmware Development', 'RTOS', 'Zephyr', 'Yocto', 'BSP', 'C/C++', 'Automotive & Semiconductor'],
   location: 'Bangalore, India',
+  status: 'Currently at Continental',
+  experienceYears: '13+',
   photo: `${BASE}profile.jpg`,
   resume: `${BASE}Chetan_Patil_Resume.pdf`,
   // TODO: replace these placeholders with real contact details.
   email: 'your-email@example.com',
   phone: '+91 00000 00000',
   linkedin: 'https://www.linkedin.com/in/your-profile',
+}
+
+// Professional highlight cards shown directly under the hero introduction.
+export const highlights = [
+  { key: 'years', tag: 'SYS_UPTIME', value: '13+', caption: 'Years of Experience' },
+  { key: 'domain', tag: 'DOMAIN', title: 'Automotive & Semiconductor', caption: 'Industry Domain' },
+  { key: 'linux', tag: 'LINUX_FW', title: 'Embedded Linux & Firmware', caption: 'Core Expertise' },
+  { key: 'products', tag: 'PRODUCT_DEV', title: 'Multiple Products', caption: 'Development Experiences' },
+]
+
+// "Engineering Beyond Code" identity card in the About section.
+export const identity = {
+  title: 'Engineering Beyond Code',
+  rows: [
+    { key: 'EXP', text: '13+ Years in Embedded Software' },
+    { key: 'DOMAIN', text: 'Automotive & Semiconductor' },
+    { key: 'STACK', text: 'Firmware & Embedded Linux' },
+    { key: 'ARCH', text: 'Architecture & System Design' },
+  ],
+  tags: ['SYSTEMS_ENGINEERING', 'EMBEDDED_LINUX', 'CPEL'],
 }
 
 export const navLinks = [

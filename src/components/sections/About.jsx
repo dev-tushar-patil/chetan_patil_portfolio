@@ -1,4 +1,5 @@
 import { about } from '../../data/portfolio'
+import EngineeringIdCard from '../ui/EngineeringIdCard'
 import Reveal from '../ui/Reveal'
 import SectionHeading from '../ui/SectionHeading'
 
@@ -17,6 +18,9 @@ export default function About() {
                 <p>{p}</p>
               </Reveal>
             ))}
+            <Reveal delay={0.2} className="pt-4">
+              <EngineeringIdCard />
+            </Reveal>
           </div>
 
           <div className="space-y-4">

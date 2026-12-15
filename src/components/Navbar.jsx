@@ -14,7 +14,7 @@ function Logo() {
         <span className="absolute -left-[3px] top-1/2 h-3 w-[3px] -translate-y-1/2 rounded-l bg-accent-300" aria-hidden="true" />
         <span className="absolute -right-[3px] top-1/2 h-3 w-[3px] -translate-y-1/2 rounded-r bg-accent-300" aria-hidden="true" />
       </span>
-      <span className="text-[15px] font-semibold tracking-tight text-ink-900">Chetan Patil</span>
+      <span className="whitespace-nowrap text-[15px] font-semibold tracking-tight text-ink-900">Chetan Patil</span>
     </a>
   )
 }
@@ -32,7 +32,7 @@ export default function Navbar() {
   }, [])
 
   useEffect(() => {
-    const onResize = () => window.innerWidth >= 768 && setOpen(false)
+    const onResize = () => window.innerWidth >= 1024 && setOpen(false)
     window.addEventListener('resize', onResize)
     return () => window.removeEventListener('resize', onResize)
   }, [])
@@ -46,7 +46,7 @@ export default function Navbar() {
       <nav className="container-page flex h-16 items-center justify-between" aria-label="Primary">
         <Logo />
 
-        <ul className="hidden items-center gap-1 md:flex">
+        <ul className="hidden items-center gap-1 lg:flex">
           {navLinks.map(({ id, label }) => (
             <li key={id}>
               <a
@@ -80,7 +80,7 @@ export default function Navbar() {
           </a>
           <button
             onClick={() => setOpen((v) => !v)}
-            className="rounded-lg p-2 text-ink-700 transition hover:bg-ink-100 md:hidden"
+            className="rounded-lg p-2 text-ink-700 transition hover:bg-ink-100 lg:hidden"
             aria-expanded={open}
             aria-controls="mobile-menu"
             aria-label={open ? 'Close menu' : 'Open menu'}
@@ -98,7 +98,7 @@ export default function Navbar() {
             animate={{ height: 'auto', opacity: 1 }}
             exit={{ height: 0, opacity: 0 }}
             transition={{ duration: 0.25 }}
-            className="overflow-hidden md:hidden"
+            className="overflow-hidden lg:hidden"
           >
             <ul className="container-page space-y-1 pb-5 pt-1">
               {navLinks.map(({ id, label }) => (

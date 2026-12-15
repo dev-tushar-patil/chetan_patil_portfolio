@@ -9,11 +9,11 @@ import { useReducedMotion } from 'framer-motion'
 const VARIANTS = {
   hero: {
     traces: [
-      { d: 'M0 90 H200 L240 50 H500', dur: 11 },
+      { d: 'M0 120 H60 L95 85 H150', dur: 8 },
       { d: 'M0 520 H160 L200 480 H430 L460 510 H600', dur: 12 },
       { d: 'M0 300 H70 L100 270 H170', dur: 7 },
       { d: 'M700 0 V70 L740 110 V160', dur: 7 },
-      { d: 'M1200 70 H1050 L1010 110 H890', dur: 9 },
+      { d: 'M1200 30 H1110 L1080 60 H1040', dur: 9 },
       { d: 'M935 330 H1000 L1040 290 H1200', dur: 8 },
       { d: 'M935 405 H990 L1030 445 H1200', dur: 9.5 },
       { d: 'M1200 560 H1070 L1030 520 H900', dur: 10 },
@@ -22,9 +22,8 @@ const VARIANTS = {
       { d: 'M640 170 H700 L730 200 V250', dur: 7.5 },
     ],
     chips: [
-      [500, 50],
-      [890, 110],
-      [690, 520],
+      [640, 170],
+      [150, 85],
     ],
   },
   section: {
@@ -144,9 +143,12 @@ export default function CircuitBackground({ variant = 'section', particles = tru
         )
       })}
 
-      {chips.map(([x, y]) => (
-        <MiniChip key={`${x},${y}`} x={x} y={y} />
-      ))}
+      {/* Small screens show only a slice of the board, which sits behind text: no chips there */}
+      <g className="max-lg:hidden">
+        {chips.map(([x, y]) => (
+          <MiniChip key={`${x},${y}`} x={x} y={y} />
+        ))}
+      </g>
     </svg>
   )
 }

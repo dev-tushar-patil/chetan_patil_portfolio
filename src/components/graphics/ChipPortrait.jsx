@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { motion, useReducedMotion } from 'framer-motion'
+import CpelChip from './CpelChip'
 
 // Pin positions along one 400-unit side; the chip body spans 56..344.
 const PINS = [86, 124, 162, 200, 238, 276, 314]
@@ -126,13 +127,18 @@ export default function ChipPortrait({ src, alt }) {
         </div>
         {/* Pin-1 marker, as on a real IC package */}
         <span className="absolute left-4 top-4 h-2 w-2 rounded-full bg-accent-400 ring-4 ring-white" aria-hidden="true" />
-        {/* Package marking, shown when the photo is in the chip */}
-        {!failed && (
-          <span className="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2 rounded-md border border-accent-200 bg-white px-2.5 py-0.5 font-mono text-xs font-medium tracking-[0.2em] text-ink-800 shadow-soft">
-            CPEL
-          </span>
-        )}
       </div>
+
+      {/* Small floating CPEL chip, shown when the photo fills the main chip */}
+      {!failed && (
+        <motion.div
+          className="absolute -left-3 bottom-[4%] w-[92px]"
+          animate={{ y: [0, -6, 0] }}
+          transition={{ duration: 5, repeat: Infinity, ease: 'easeInOut' }}
+        >
+          <CpelChip />
+        </motion.div>
+      )}
     </motion.div>
   )
 }
